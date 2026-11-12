@@ -20,6 +20,10 @@ Manuels fournis avec GregorioTeX, hors dépôt, à consulter pour les noms et la
 - **`GregorioNabcRef.pdf`** : langage NABC (glyphes de base, modificateurs, prépunctis et subpunctis, lettres significatives, tables de Cardine avec leur code NABC).
 - **`GregorioRef.pdf`** : manuel général ; la section 6.4 décrit la syntaxe des notes GABC, dont les signes rythmiques (6.4.10).
 
+Points de notation précisés par marteo (12/11/2026) :
+- **Liquescence NABC `>` (`or>`, `vi>`, `pe>1`…) :** soit les notes du glyphe de base, la dernière avec une liquescence augmentative (GABC `>`), soit une note de plus, diminuée (GABC `~`). Les deux sont justes : `cum(hggof~|cllsc3`or>)`, où `or>` couvre `go f~`, n'est pas une incohérence.
+- **Chiffres de position de l'épisème (`_0`, `_1`) :** ils n'ont pas de sens sur une virga (`gv_` : toujours au-dessus) ni dans un groupe de deux notes ascendantes, et seulement deux (`gh_` : au-dessus de la deuxième ; `g_h` : en dessous de la première).
+
 ## Mise en place
 
 ```bash
