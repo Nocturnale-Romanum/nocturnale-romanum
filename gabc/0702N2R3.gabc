@@ -1,14 +1,18 @@
+name:Beata quae credidisti quoniam V Venite et audite V Gloria;
+office-part:re;
 mode:6;
+submitter:marteo;
+nabc-lines:1;
 %%
-(c4) Be(d)á(ffo1!gv)ta<sp>*</sp>(f) quæ(f) cre(fg)di(f)dí(f!gwhgh)sti,(hg) (,)
-quó(hj)ni(h)am(hg~) per(gh~)fi(f)ci(e)en(dfc~)tur(ixf!gwhg/hih!g) in(FGhvGFg) te(gf) (;)
-quæ(fh) di(jjo1!kv)cta(j) sunt(j) ti(jk)bi(j) a(hi/hhO1g) Dó(h)mi(h!iwjIHi)no.(ih) (:)
-Et(hg~) a(hj)it(ij) Ma(hg)rí(FGhvGFg)a:(gf) (;)
-<sp>+</sp> Ma(cd)gní(ffo1!gv)fi(f)cat(f) á(g)ni(f)ma(fe) me(f!go1!hv)a(ixhjhhg/hwiHG) Dó(f)mi(FGhvGFg)num.(gf) (::)
-<sp>V/</sp> Ve(f)ní(f!go1!hv)te,(jh) et(i) au(gh~)dí(f!gwhg)te,(gf) (;)
-et(f) nar(df)rá(f)bo(f) quan(fg~)ta(f) fe(f)cit(f) De(f)us(f) á(ghf)ni(fe)mæ(f!go1!hv) me(ixig!hwiHG)æ.(ghGFgf) (::)
-<sp>+</sp> Ma(cd)gní(ffo1!gv)fi(f)cat.(f) (::)
-<sp>V/</sp> Gló(f!go@hv)ri(h)a(ixihivHGhg) Pa(ixh!iwj!kv)tri,(j) et(jh) Fí(gh)li(f!gwhg)o,(gf) (;) 
-et(f) Spi(f)rí(ghf)tu(fez)i(f!go@hv) San(ixig!hwiH!gs<)cto.(ghGFgf) (::)
-<sp>+</sp> Ma(cd)gní(ffo1!gv)fi(f)cat.(f) (::)
+(c4) Be(d|/obta)á(f_0fg|scM1)ta(f|ta) <sp>*</sp> quæ(f|ta) cre(fg|pe)di(f|ta)dís(ghgh|//tr)ti,(hggof.|cl!pi) (;) quó(fj_jk|pe-hjpehl)ni(j|tahh)am(j|tahh) per(jk~|ta>hh)fi(j|tahh)ci(j|tahh)én(j|vihh)tur(ixhi__HG_|////pe-1hhsu1sut1) in(ixhj__h/hwihi|//////toShjqlhl!pohl) te(ih__|cl-hh) (,) quæ(j|vihhlsl3lse3) dic(j|vihh)ta(iyij|////pe) sunt(h_hghg__|vi-pf-) ti(fg!hv_GFg|//ci-hhpp2vihh)bi(gf__|cl-) a(f|ta) Dó(fe/fog|clpq)mi(d!ewfE__DCd|ql!vsppt1su2vi)no.(c_d/ed..|sf-) (:) Et(c|ta) a(d|vi)it(ffoe|pr) Ma(g_h!jvH__G/hwi_HG|vi-hjppt2sut2qi-hlsu2)rí(fg!hv_GFg|//ci-hhpp2vihh)a:(gf..|cl-) (:)
+
+<sp>+</sp> Ma(f|```talse4)gní(hj|``pelsl1)fi(ixi!jwkJ__IHi|////qlhl!vshlppt1su2vihl)cat(ih__|cl-hh) (,) á(ixhi|////pe)ni(h|ta)ma(h|ta) me(ixhih|////to)a(ghg|//to) Dó(f|ta)mi(fg!hv_GFg|//ci-hhpp2vihh)num.(gf..|cl-) (::)
+
+<sp>V/</sp> Ve(f|ta)ní(f!goh|sa)te,(ih__/iv_HGhg__|cl-hhci-hhcl-hh) et(ixh!iwj_/kv|////ql-hjppt1vihm) au(j|tahh)dí(jk|pehi)te,(jh|clhhlsc3) et(ixi|////vihh) nar(gh|pe)rá(f!gwhg__|ql!cl-ppt1)bo(gf..|cl-) (;) quan(f|vi)ta(df|pe) fe(f|ta)cit(f|ta) De(fg|pe)us(f|ta) á(ghf|//to)ni(gf|cllsc3)mæ(f!goh|sa) me(ixi_g!hwi_HG|////cl-hhql-hisu2)æ.(gh__GFgf..|pe-1su2cl-) (::)
+
+<sp>+</sp> Ma(f|```talse4)gní(hj|``pelsl1)fi(ixi!jwkJ__IHi|////qlhl!vshlppt1su2vihl)cat.(ih__|cl-hh) (::)
+
+<sp>V/</sp> Gló(f!goh|sa)ri(h|vi)a(ixih__/iv_HGhg__|////cl-hhci-hhcl-hh) Pa(ixh!iwj_/kv|////ql-hjppt1vihm)tri,(j|vi) et(jh|clhhlsc3) Fí(ixij|////pehh)li(ih|cllsc3)o,(h_|ta) (,) et(h|ta) Spi(h|ta)rí(hg|cllsc3)tu(ixi|////vi)i(gh|pe) Sanc(f!gwhg__|ql!cl-ppt1)to.(gf..|cl-) (::)
+
+Ma(f|```talse4)gní(hj|``pelsl1)fi(ixi!jwkJ__IHi|////qlhl!vshlppt1su2vihl)cat.(ih..|cl-cb) (::)
 
