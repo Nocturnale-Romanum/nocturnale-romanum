@@ -1,12 +1,13 @@
+name:Dicit mater Jesu V Et ait ad illos;
+office-part:re;
 mode:3;
+submitter:marteo;
+nabc-lines:1;
 %%
-(c4) Di(eFsss)cit<sp>*</sp>(ed) ma(g)ter(hj~) Je(j)su(ikjjhivhhO1g) ad(hi~) il(ih/ikggfe~)lum:(fe) (;) 
-Fi(ggo1!hv)li,(e) quid(Fsss) fe(ed)cí(DFgh/hgh)sti(hg) no(hj)bis(ikjJs) sic?(iio1!jv) (:)
-<sp>+</sp> Ec(h)ce(hg) pa(hi)ter(g) tu(hf!gwhgh)us(hg) et(gh~) e(ge/fgef)go(ed) (;)
-do(f)lén(FGhwiH!Gs<)tes(gvfgFD) quæ(fe)re(fg)bá(ggO1egvFEDEFgf)mus(egfFs) te.(fe) (::)
-<v>{\scriptsize\itshape t.p.\ }</v> Al(Fssfd~)le(d/ghffO1e)lú(egfFs)ja.(fe) (::)
-<sp>V/</sp> Et(gj~) a(j)it(j) ad(j) il(ikjJs)los:(h!iwjIHG) quid(ij~) est(h) quod(h) me(hg) quæ(h)re(j)bá(ikjJs)tis?(hi) (;)
-Ne(hg)sci(hi)e(i)bá(i)tis(i) qui(i)a(i) in(ij) his,(i) (,)
-quæ(i) Pa(i)tris(i) me(ij)i(i) sunt,(i) o(i)pór(ikjjvIHiwji>)tet(hg) me(GHiwj) es(jiihivHGh)se.(hg) (::)
-<sp>+</sp> Ec(h)ce.(hg) (::)
+(c4) Di(fv_//fsfsfs|/obvi-/ts)cit(ed__|cl-) <sp>*</sp>() ma(g|vi)ter(hj~|pe~hi) Je(j|vihi)su(ikjjohiv_hhog|tohi!pihi/vi-hiprhi) ad(hi|pe) il(ih/ijggv_FEf|clhhtoS2hhci-hhvihh)lum:(fe..|cl-) (:) Fi(ggoh|sa)li,(e.|ta) (;) quid(fsfsfs_|ts-) fe(ed|cl)cís(d_f!gwh/hgh|qlppt2po)ti(hg__|cl-) no(hj|pehh)bis(ikjjs|tohisthk) sic?(iij.|sa-) (:) 
 
+<sp>+</sp> Ec(h|vi)ce(hg|cl) pa(ixhi|////pe)ter(h|ta) tu(h_f!gwhgh|cl-ql!po)us(hg__,|cl-) et(gh|pe) e(ge/fv_/gef|poG1po)go(ed__|cl-) (;) do(f|vi)lén(ixfg!hiH~G~|/////to>pp2)tes(gv_//fgFD_0,|vi-pesu1sut1) quæ(fe|cllsc3)re(fg|pe)bá(ggoegvFEDef/gf|prvisu3lsc3sf)mus(ef|pe) te.(fe..|cl-) (::) 
+
+<i><c>T.P. </c></i> Al(fsfsfs|ts-)le(d_0//ghffoe|to!pippt1)lú(egffs|tosthh)ia.(fe..|cl-) (::)  
+
+<sp>V/</sp> Et(i|ta) a(ikjjs|//tohisthk)it(h!iwj_i_hhog|ql!cl-ppt1prhj) ad(i|vi) il(ij~|ta>)los:(h|ta) (,) quid(hi|pe) est(h|ta) quod(h|ta) me(hg|cllsc3) quæ(h|vi)re(j|vihj)bá(ikjjs|//tohisthk)tis?(ji..|cl-hh) (;) Nes(ig|clhhlsc3)ci(hi|pehh)e(i|tahh)bá(ijO1|vshh)tis(i|tahh) qui(i|tahh)a(i|tahh) in(i|tahh) his,(i|tahh) quæ(i|tahh) Pa(i|tahh)tris(i|tahh) me(ijO1|vshh)i(i|tahh) sunt,(i_|tahh) (,) o(i|ta)pór(i_k_j_jv_I_H/iwj_i_|toShjvi-hksut2qihl!cl-hl)tet(hg|cllsc3) me(g_h!iwj|```qlppt2) es(jiioh/iv_HGh|///clhh!pihhci-hhvihh)se.(ixgh/ih|/////sf-) <sp>+</sp> Ecce.(::h+)
