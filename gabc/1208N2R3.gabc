@@ -1,8 +1,18 @@
+name:Signum magnum (sine alleluia) V Induit eam V Gloria;
+office-part:re;
 mode:7;
+submitter:marteo;
+nabc-lines:1;
 %%
-(c3)Si(i)gnum(h>) ma(HIjv/hhO1g)gnum(EF!gwhe!/feeO1d) <v>\greheightstar</v>(;) ap(f)pá(h)ru(g)it(h) in(i>) cœ(hg/ig!hwihi)lo.(i) (:)
-Mú(ei)li(i)er(i!jwkijIHih) a(i)mí(i!jwkjklv)cta(lm) so(ikJHi!jwkjk)le,(ji) (;) et(ij~) lu(jhiHGFEig!hwihi)na(i) sub(i) pé(ij)di(i)bus(hiHF) e(fshshsiV!hg~)jus.(hg)  
-†(:) Et(e) in(f>) cá(ef)pi(e)te(d) e(fhGF/ivGHij>)jus(i) (;) co(iki)ró(ijIHGHihiGH/ivHGF/hvGFhvGF/HI/jwkJIjvIHi) (;) (IJ/kwl/KJI/jwk/JI/jvIH/g!hoi) (,)(HI/jwk/JIj)na(ji) (;) stel(ij~)lá(hf/hv/ghFE)rum(fe) du(de)ó(EF!hvGF!gwh)de(e)cim.(e/ffO1e) 
-<sp>V/</sp>(::) In(i!jwkJI)du(hg)it(hi/hhO1g) e(h)am(h) Dó(hi)mi(h)nus(h) ve(h)sti(h)mén(h)tis(h) sa(h)lú(hi)tis,(h) (,) in(h>)du(h)mén(h>)to(ig) ju(hi)stí(hi)ti(ig)æ,(hih!g/hv) (;) et(hg~) qua(hi)si(h) spon(h>)sam(h) or(ig)ná(hi)vit(hi) e(i!jwkj)am(ji) (;) mo(i)ní(iji/jvIH)li(hg)bus(h!iwji/jkj) su(ih!iwjij)is.(ivHGhg) †(::) Et.(e) (::) (c2)
-Gló(g!hwiHG)ri(fe)a(fg/ffO1e) Pa(ge)tri,(fg) et(fg) Fí(g)li(g!hwih)o,(hg) (;) et(g) Spi(g)rí(ghghGF)tu(fe)i(f!gwhg/hih) San(gf!gwhgh)cto.(gvFEfe)  
-†(::) Et.(c) (::)
+(c3) Si(i|obvi)gnum(h|ta) ma(hi/jhhog|cl!pipp2)gnum(e_f!gwhe/fveeod|ql!clppt2vipr) <sp>*</sp>(;) ap(f|vi)pá(h|vi)ru(g|ta)it(h|vi) in(i|vihh) cæ(hg/i_g!hwihi|cllsc3/cl-hiqlhi!pohi)lo.(i.|tahh) (:)
+Mú(e_i|peS)li(i_k_i_|toShl)er(jv_IHi_h_|ci-hjcl-hj) a(i|vihi)míc(i!jwkjk_lv|qlhi!po-1hippt1/vihp)ta(l_m|/////peShl) so(i_0kvJHi!jwkjk|///cihjppt1lsc3/qlhj!pohjppt1)le,(ji..|cl-hj) (;) et(ij|pehi) lu(j_h!iwj_GFEisisj_g!hwihi|cl-hjql-hjsu3dshiclhiqlhi!pohi)na(i|vi) (,) sub(i|vihh) pé(ij|pehi)di(i|vihh)bus(hiHF|pehisu2) e(fshshs_ivHGh|tsM-cilsc3vi)jus.(hg..|cl-) (:)
+
+<sp>+</sp> Et(e|ta) in(f|vi) cá(ef|pe)pi(e|ta)te(d|ta) e(f_h_GFiv_//gh/ijh|pe-1su2vi-//tohjpp2)jus(h_|tahi) (;) co(i_k_i_|toShl)ró(ijIH_0|pehhsu1sut1|//gh/ihi_|po-1pp2|//gh!ivHGF_0|vihhpp2su2sut1|//hvGFhvGF_0,|cilsc3visu1sut1|h_i!jwkJIjvIHi_,|``qlhkppt2su2/cihjlsc3vi-hj|i_j!kwl_/KJIkvJI_0,|////////ql-hpppt2su3vihpsu1sut1|jv_IH/g!hoi_|ci-hksa-hh|//h_i!jwkJIj|qlhkppt2su2vihk)na(j_i_|cl-hk) (;) stel(ij~|pe~hj)lá(hf/hv_//ghFE|clvi-/pesu2)rum(f_e_|cl-) du(de|pe)ó(e_f!gwhGF!gwh|ql-ppt2sut2qi)de(efe|toS)cim.(e.|ta) (::)
+
+<sp>V/</sp> In(i!jwk_JI|ql-hmppt1su2)du(hg|cllsc3)it(h_i/hhog|peS``pr) e(h|vi)am(h|vi) Dó(hi|pe)mi(h|ta)nus(h|ta) ves(h|ta)ti(h|ta)mén(h|ta)tis(h|ta) sa(h|ta)lú(hi|pe)tis,(h|ta) (,) in(h>|ta>)du(h|ta)mén(h|ta)to(ig|cllsc3) jus(hi|pe)tí(hi|pe)ti(iiog|pr)æ,(h_0/ivHG_/h.|ta-ciSvi-) (;) et(e|ta) qua(ehg|//to)si(h|vi) spon(ij|pe)sam(i|ta) or(i|ta)ná(ikj|//tohllss3)vit(hi|pehj) e(i!jwkj__|qlhl!cl-hlppt1)am(ji..|cl-hj) (;) mo(i|ta)ní(ijij_IH|//tohjci-hk)li(ih|cllsc3)bus(h!iwji/jkj|ql!clppt1tohm) su(i_h!iwjij|cl-hhqlhh!pohh)is.(iv_HGhg..|ci-hhcl-hh) (::)
+
+<sp>+</sp> Et.(e|ta) (::)
+
+<sp>V/</sp> Gló(i!jwk_JI|ql-hmppt1su2)ri(hg|cllsc3)a(h_i/hhog|peS``pr) Pa(ig|cllsc3)tri,(hi|pe) et(hi|pe) Fí(i|tahh)li(i!jwkj__|qlhl!cl-hlppt1)o,(ji..|cl-hh) (;) et(i|tahh) Spi(i|tahh)rí(ijij_IH|//tohjci-hk)tu(ih|cllsc3)i(h!iwji/jkj|ql!clppt1tohm) Sanc(i_h!iwjij|cl-hhqlhh!pohh)to.(iv_HGhg..|ci-hhcl-hh) (::) 
+
+<sp>+</sp> Et.(e|tacb) (::)
