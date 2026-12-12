@@ -1,6 +1,17 @@
+name:Electa mea candida V Veni de Libano V Gloria;
+office-part:re;
 mode:6;
+submitter:marteo;
+nabc-lines:1;
 %%
-(c4)E(f)lé(h)cta(ixgih!g/hfg) me(fe!fwgfg)a(gf) <v>\greheightstar</v>(;) cán(hj~)di(h)da(hg) si(h)cut(g) nix(fhg) in(h>) Lí(jjh!iwj)ba(g)no,(fgFD!ewf/gf/ddO1c) (:) 
-si(d)cut(fdf) fa(gf/ghGF)vus(gf) di(ixgi)stíl(ggf/gh~)lans(h) (;) lá(fh)bi(h)a(gf) e(ixgsisisg!hw!i!hg~)jus.(hg) †(:) Mel(f) et(gh>) lac(hvGFefeDCded) (;) sub(cd) lin(fe/g!h@gf~)gua(gf) il(ixhjHG!hwiHG)lí(FG!hvGFg)us.(gf) 
-<sp>V/</sp>(::) Ve(f!go1h)ni(ixih/ivHG/hg) de(h) Lí(ixh!iwj!kv)ba(j)no,(j) (,) spon(j>)sa(jh) me(ixi)a,(gh) ve(f!gwhg)ni,(gf) (;) co(f)ro(df)ná(f)be(f)ris(f) co(f)ró(f)na(ghf) gra(fe)ti(f!go1h)á(ixig!hwiHG)rum.(ghGF/gf) †(::) Mel.(f) (::) 
-<sp>V/</sp> Gló(f!go1h)ri(h)a(ixih/ivHG/hg) Pa(ixh!iwj!kv)tri,(j) et(jh) Fí(gh)li(f!gwhg)o,(gf) (;) et(f) Spi(f)rí(ghf)tu(fez)i(f!go1h) San(ixig!hwiH!Gs<)cto.(ghGFgf) †(::) Mel.(f) (::)
+(c4) E(f|/obta)léc(h|vi)ta(ixg_i_H_G_/hfg|/////pe-1hisut2pohi) me(f_e!fwgfg|cl-ql!po)a(g_f_|cl-) *(,) cán(hj~|pe~hi)di(h|tahi)da(hg|clhhlsc3) sic(h|vi)ut(g|ta) nix(fhg|to) in(h|vi) Lí(jv_j_h!iwj|vi-hkcl-hkqihk)ba(g|tahi)no,(fgFD_0/ef!gv_//d_e/ddoc.|pesu1sut1/vi-pp2/peSpr) (;) sic(d|ta)ut(fdf|po) fa(gf/ghGF|cllsc3pesu2)vus(g_f_|cl-) di(ixgi|////pe)stíl(ggof/gh~|prpe~hi)lans(h|vi) (,) lá(fh|pe)bi(h|vi)a(gf|cl) e(ixgsisis_g!hwi_H~G~|/////tsM-hhqlhi!cl->hippt1)jus.(hg..|cl-) (:)
+
+<sp>+</sp> Mel(f|ta) et(ghg~|pe>) lac(hv_GFefDCded_|ci-pesu2toS2) (,) sub(cd|pe) lin(fe/ghG~F~|cllsc3to>)gua(g_f_|cl-) il(ixh!iwj_I_H_Ghwi_HG|//ql-hjppt1sut3qi-hksu2)lí(fg!hv_GFg|//ci-pp2vi)us.(gf..|cl-) (::) 
+
+<sp>V/</sp> Ve(f!goh|sa)ni(ixih__/iv_HGhg__|////cl-hhci-hhcl-hh) de(h|vi) Lí(ixh!iwj_/kv|////ql-hjppt1vihm)ba(j|vihh)no,(j|vihh) spon(j|vihh)sa(jh|clhhlsc3) me(ixi|/////vi)a,(gh|pe) ve(f!gwhg__|ql!cl-ppt1)ni,(gf..|cl-) (;) co(f|vi)ro(df|pe)ná(fg|pe)be(f|ta)ris(f|ta) co(f|ta)ró(f|ta)na(ghf|//to) gra(gf|cllsc3)ti(f!goh|sa)á(ixi_g!hwi_HG|////cl-hhqi-hhsu2)rum.(gh__GFgf..|pe-1su2cl-) (::)
+
+<sp>+</sp> Mel.(f|ta) (::)
+
+<sp>V/</sp> Gló(f!goh|sa)ri(h|vi)a(ixih__/iv_HGhg__|////cl-hhci-hhcl-hh) Pa(ixh!iwj_/kv|//ql-hjppt1vihm)tri,(j|vihh) et(jh~|vi>hhlsi6) Fí(ixij|////pehh)li(ih|cllsc3)o,(h|ta) (,) et(h|ta) Spi(h|ta)rí(hg|cllsc3)tu(ixi|/////vi)i(gh|pe) Sanc(f!gwhg__|ql!cl-ppt1)to.(gf..|cl-) (::)
+
+<sp>+</sp> Mel.(f|tacb) (::)
