@@ -1,18 +1,18 @@
+name:Haec est arbor dignissima V Crux praecellenti V Gloria;
+office-part:re;
 mode:3;
+submitter:marteo;
+nabc-lines:1;
 %%
-(c4) Hæc(e) est(ed) ar(gh~)bor<sp>*</sp>(g) di(h)gnís(jijIHG)si(fg)ma,(g) (,)
-in(g) pa(h)ra(hg)dí(hj)si(j) mé(k)di(j)o(h) si(k)tu(j)á(kvJIHiwj!kvJIj)ta,(ji) (;)
-<sp>+</sp> In(gh>) qua(ge) sa(g)lú(hg)tis(hj) au(hvGFghgh)ctor(hg) (,)
-pró(h)pri(g)a(g) mor(ivHGhvGEf)te(e) (:)
-mor(e!fwg!h>)tem(g) ó(h>)mni(g)um(gh!iwji/jkj) (,)
-su(h)per(hvGF)á(egfFs)vit.(fe) (::)
-<v>{\scriptsize\itshape t.p.\ }</v> Al(gh~)le(g)lú(gef)ja,(ed) (,) 
-al(de)le(GHjvIHjg/hwiHG)lú(egfFs)ja.(fe) (::)
-<sp>V/</sp> Crux(i) præ(i)cel(i)lén(ikjJs)ti(h!iwji/hhO1g) de(hg)có(h)re(j) fúl(i)gi(ikjJs)da,(ji) (;)
-quam(hg~) Hé(hi)le(i)na(i>) Con(i)stan(i)tí(i)ni(h) ma(ij~)ter(i) (,)
-con(i)cu(i)pi(i)scén(i!jo1)ti(i) á(i)ni(i)mo(ikjIHiwji) re(hg)qui(GHiwj)sí(jiiO1hivHGh)vit.(hg) (::)
-<sp>+</sp> In.(gh>)  (::)
-<sp>V/</sp> Gló(ikjjs)ri(h!iwji)a(hhO1!g) Pa(hg)tri,(h) et(j) Fí(i)li(ikjjs)o,(ji) (;) 
-et(i) Spi(i)rí(ikjjvIHiwji)tu(hg)i(GHiwj) San(jiiO1hivHGh>)cto.(hg) (::)
-<sp>+</sp> In.(gh>) (::)
+(c4) Hæc(g|/obta) est(gh/ji/jo|sforhl) ar(i|tahh)bor(jsjsjs|tshh) di(h|ta)gnís(h_k|peShj)si(k|vihj)ma,(kj/kjji__|clhjlsm2clShjcl-hklsco2) (,) in(g|ta) pa(h|vi)ra(g|ta)dí(hi|pe)si(i|ta) mé(j|vihh)di(ji|clhhlsc3)o(i|vi) si(g|ta)tu(g|ta)á(hg/hsjsjskjjs|////cltsMclhlsthm)ta,(ji..|cl-hh) (:)
 
+<sp>+</sp> In(hf~|vi>lsi6) qua(g|vi) sa(h!iwj|````vi-qlhl)lú(ji|clhhlsc3)tis(h|vi) auc(g_f!gwhgh|cl-qlhg!pohg)tor(hg__|cl-) (,) pró(g|ta)pri(g|ta)a(h|vi) mor(ge__/fv_ED|cl-ci-)te(ed..|cl-) (;) mor(f|vi)tem(ghg|//to) óm(ixhiH___GFg_h|/////toShhsu2peShh)ni(g|ta)um(g|ta) su(g_h!iwjIHi____g!ix!hwi_HG|ql-hjppt2sut2cl-hkqi-hksu2)pe(e|ta)rá(egffs|tosthh)vit,(fe..|cl-) (;) al(f!gwh>|vihdql>hh)le(hg__|cl-)lú(gf_15fv_E~D~|clSci~)ia,(ed..|cl-) (,) 
+al(f!gwh>|vihdql>hh)le(hv_GFg_/ef!hv_GFghg|ci-vi-//ci-hhpp2/tohh)lú(egffs|tosthh)ia.(fe..|cl-) (::) 
+
+<sp>V/</sp> Crux(i|tahh) præ(i|tahh)cel(i|tahh)lén(ikjjs|//tohjsthl)ti(h!iwji__/hhog|qlhj!cl-hjppt1``prhl) de(ig|cllslc2)có(h|vi)re(j|vihh) fúl(i|tahh)gi(ikjjs|//tohjsthl)da,(ji..|cl-hh) (;) quam(ig~|vi>lsi3) Hé(hi|pe)le(i|tahh)na(i|tahh) Con(i|tahh)stan(i|tahh)tí(i|tahh)ni(i|tahh) ma(ijO1|vs)ter(i|tahh) (,) con(i|tahh)cu(i|tahh)pi(i|tahh)scén(ijO1|vs)ti(i|tahh) á(i|tahh)ni(i|tahh)mo(ikjjvI_____H/iwji__|toShlvi-hlsut2qihl!cl-hl) re(hg|cllsc3)qui(g_h!iwj|```qlppt2)sí(jiioh/iv_HGh|///clhh!pihhci-hhvihh)vit.(hg..|cl-) (::) 
+
+<sp>+</sp> In(hf~|vi>lsi6) qua(g|vi) sa(h!iwj|````vi-qlhl)lú(ji|clhhlsc3)tis.(h|vi) (::) 
+
+<sp>V/</sp> Gló(ikjjs|//tohjsthl)ri(h!iwji__|qlhj!cl-hjppt1)a(hhog|pr) Pa(ig|cllslc2)tri,(h|vi) et(j|vihh) Fí(i|tahh)li(ikjjs|//tohjsthl)o,(ji..|cl-hh) (;) et(i|tahh) Spi(i|tahh)rí(ikjjvI_____H/iwji__|toShlvi-hlsut2qihl!cl-hl)tu(hg|cllsc3)i(g_h!iwj|```qlppt2) Sanc(jiioh/iv_HGh|///clhh!pihhci-hhvihh)to.(hg..|cl-) (::)
+
+<sp>+</sp> In(hf~|vi>lsi6) qua(g|vi) sa(h!iwj|````vi-qlhl)lú(ji|clhhlsc3)tis.(h|vicb) (::)
