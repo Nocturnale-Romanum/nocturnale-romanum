@@ -1,5 +1,17 @@
+name:Magnificat V Ecce enim ex hoc V Gloria;
+office-part:re;
 mode:5;
+submitter:marteo;
+nabc-lines:1;
 %%
-(c3)Ma(df~)gní(gxfef!gvFE)fi(d)cat(fh) <v>\greheightstar</v>() á(hi)ni(h)ma(hvGF) me(ivhshs/jkIHhf/hhoi)a(h) (,) Dó(hji/ghf/efd!ef)mi(e)num.(e) †(:) Qui(d)a(ef) fe(gxfgef)cit(ed) mi(d)hi(fh) ma(hiHG/i!j@ih~)gna(ih) (;) qui(i) po(hk)tens(kjk) est,(iiO1h/ih/ijh) (:) et(d) san(gxeg~)ctum(g) no(gxgsgsge)men(f!gwhGFE!fwgFE) e(DE!fvEDe)jus.(ed) 
-<sp>V/</sp>(::) Ec(h)ce(hi/hshsfgf) e(hi)nim(h) (,) ex(h) hoc(h) be(h)á(hf)tam(fi) me(gh) di(hg!hwihi)cent(ih) (;) om(d>)nes(f) ge(h)ne(hg/hg)ra(gf)ti(hi)ó(hg!hwihGFg)nes.(gf) †(::) Qui(d)a(ef) 
-<sp>V/</sp>(::)  Gló(h)ri(h)a(hi/hshsfgf) Pa(hf)tri,(fi) et(gh) Fí(h)li(hg!hwihi)o,(ih) (;) et(h) Spi(h)rí(hg/hg)tu(gf)i(hi) San(hg!hwihGFg)cto.(gf) †(::) Qui(d)a.(ef) (::)
+(c4) Ma(d|/obta)gní(f_0fg|scM1)fi(f|ta)cat(f|ta) <sp>*</sp>() á(fg|pe)ni(g|vi)ma(g|vi) me(g_f!gwhgh|cl-ql!po)a(hg__|cl-) Dó(f|ta)mi(f|ta)num.(dcf_/ghggf..|po-1lsi4toS2hicl-hj) (:)
+
+<sp>+</sp> Qui(f|ta)a(hg|cllsc3) fe(gj|pehh)cit(j|tahh) mi(jk!lv_KJk|//ci-hppp2vihp)hi(kj__|cl-hl) ma(ixj_h/hwihi|//////cl-hj``qlhj!pohj)gna(ih__|cl-hh) (,) qui(ixh_g!hwi_HG|/////cl-hhql-hisu2) po(f|ta)tens(fg!hvGFg|//ci-hhpp2vihh) est,(gf..|cl-) (;) et(f|ta) sanc(ixghgh_/i>|/////tr-3vi>hj)tum(h|ta) no(h|ta)men(hjH___G/hwi_HG|pe-1hjsut2qi-hksu2) e(fg!hv_GFg|//ci-hhpp2vihh)jus.(gf..|cl-) (::)
+
+<sp>V/</sp> Ec(j|vihh)ce(jk_/jsjs_/hih|pe-hlds-hmtohm) e(jk|pehj)nim(j|tahh) ex(j|tahh) hoc(j|tahh) be(j|tahh)á(jh|clhhlsc3)tam(hk|pehj) me(ij|pehh) di(j_i!jwkjk|cl-hjqlhk!pohk)cent(kj..|cl-hi) (;) om(j|tahh)nes(j|tahh) ge(j|tahh)ne(ji/ji|pfhilsc2)ra(ih|clhhlsc3)ti(j_k|peShj)ó(ixj_i!jwkJ__IHi|//////cl-hlqlhl!vshlsu2vihl)nes.(ih..|cl-) (::)
+
+<sp>+</sp> Qui(f|ta)a(hg|cllsc3) fe(gj|pehh)cit.(j|tahh) (::)
+
+<sp>V/</sp> Gló(j|vihh)ri(j|vihh)a(jk_/jsjs_hih|pe-hlds-hmtohm) Pa(jh|clhhlsc3)tri,(hk|pehj) et(ij|pehh) Fí(j|vihh)li(j_i!jwkjk|cl-hjqlhk!pohk)o,(kj..|cl-hj) (;) et(j|vihh) Spi(j|vihh)rí(ji/ji|pfhilsc2)tu(ih|clhhlsc3)i(j_k|peShk) Sanc(ixj_i!jwkJ__IHi|//////cl-hlqlhl!vshlsu2vihl)to.(ih..|cl-) (::)
+
+<sp>+</sp> Qui(f|ta)a(hg|cllsc3) fe(gj|pehh)cit.(j|tahhcb) (::)
